@@ -1,0 +1,1836 @@
+{
+ "generated": "2026-11-26",
+ "note": "Original downloads kept unmodified. KayKit GitHub repos and Poly Haven/Scitizia/Vuena were not archives: see kaykit/kaykit_commits.txt and AssetSources.md.",
+ "files": [
+  {
+   "path": "10_Source_Archives/community/3d-apocalyptic-building-city-cc0/lowpoly-apocalyptic-buildings-by-majadroid.zip",
+   "bytes": 38420158,
+   "sha256": "4117bd1d2e815223762c1dbd53e80ee050f64ed7e2b4b43a2bc00ebf20b7df6b"
+  },
+  {
+   "path": "10_Source_Archives/community/3d-apocalyptic-building-city-cc0/s-buildings-00.jpg",
+   "bytes": 100542,
+   "sha256": "d1f81118b5a42aef1523535280a3ca6e75cb7154a24ad77d7bce0a534cdbddc5"
+  },
+  {
+   "path": "10_Source_Archives/community/3d-apocalyptic-building-city-cc0/s-buildings-01.jpg",
+   "bytes": 142664,
+   "sha256": "3d1f197e47e1c07f03affb9f6a6db5087556c020f070e39ded45f071f60eeea0"
+  },
+  {
+   "path": "10_Source_Archives/community/3d-apocalyptic-building-city-cc0/s-buildings-02.jpg",
+   "bytes": 154587,
+   "sha256": "aeecebef5cab84edbf0c3c5d76d76df2c95747a6b523fc251e6fccfaeb6cebdd"
+  },
+  {
+   "path": "10_Source_Archives/community/3d-apocalyptic-building-city-cc0/s-buildings-03.jpg",
+   "bytes": 156821,
+   "sha256": "a7e81656881497845457f302504f37be405d150904968b3505169860935ec1ba"
+  },
+  {
+   "path": "10_Source_Archives/community/3d-apocalyptic-building-city-cc0/s-city-scene.jpg",
+   "bytes": 226619,
+   "sha256": "248cbe30171e09dd90707d5840e44d5dc12996c739660e37ed027053272a6665"
+  },
+  {
+   "path": "10_Source_Archives/community/3d-horror-game-monster/Colors.zip",
+   "bytes": 146580929,
+   "sha256": "f147414a816ec91b08a41cb7fd9dedc9da9e35edde36ffdabefed5d9725da4ef"
+  },
+  {
+   "path": "10_Source_Archives/community/3d-horror-game-monster/Poses.zip",
+   "bytes": 86723187,
+   "sha256": "10b7f947b64a6e1cf4f845800f8417d91e830f6df56c24a03922065df2cf0af3"
+  },
+  {
+   "path": "10_Source_Archives/community/3d-horror-game-monster/monster_2.jpg",
+   "bytes": 15418,
+   "sha256": "612573e0247f7f0eaea71856fffb5ebd776e58077aa79f96b61bbb9347f1f7d4"
+  },
+  {
+   "path": "10_Source_Archives/community/adolescent-female-character/cyclesSpin.png",
+   "bytes": 375975,
+   "sha256": "de32ddf51d7570d72a9551d4ab71ca320de86e6b20bbdaaa242418aa010bdc69"
+  },
+  {
+   "path": "10_Source_Archives/community/adolescent-female-character/lowPoly.png",
+   "bytes": 556690,
+   "sha256": "9e10151fc0721d294397cd1686c051565e299147c8aa3edca75c1ec832866ee9"
+  },
+  {
+   "path": "10_Source_Archives/community/adolescent-female-character/lowPoly.zip",
+   "bytes": 50987948,
+   "sha256": "fdcc25e02afe26e89231e2633c9a87eae9f889105503af8d31f4419f870c35cd"
+  },
+  {
+   "path": "10_Source_Archives/community/adolescent-female-character/lowPoly_preview.png",
+   "bytes": 368557,
+   "sha256": "855cf063bb9151dd5f0ba6812380c8540ad0ad79b4556d8b5340a5908aa88501"
+  },
+  {
+   "path": "10_Source_Archives/community/adventure-kid/adventure_kid.blend",
+   "bytes": 216824,
+   "sha256": "91b8ad9907f1ae21793250ff37d2e5a2858be69d48a68ccd76cc2e5476d68308"
+  },
+  {
+   "path": "10_Source_Archives/community/adventure-kid/adventure_kid.png",
+   "bytes": 24719,
+   "sha256": "4a133f136cbdfd3238fd817e56cbf18a6f08031412e2b966fc9e7a9b8a3a8dbd"
+  },
+  {
+   "path": "10_Source_Archives/community/angler-man-3d/1preview cycles.png",
+   "bytes": 215513,
+   "sha256": "155f3a9020833b4417e9597a94fcb37f743b5055777fa81cac9a0a29258d63e7"
+  },
+  {
+   "path": "10_Source_Archives/community/angler-man-3d/1preview cycles1.png",
+   "bytes": 204991,
+   "sha256": "fb5a1060f9adbe3f888b3113578d773331eddb2bc8e8412c14c06c661a03501b"
+  },
+  {
+   "path": "10_Source_Archives/community/angler-man-3d/SSAD_0001_by_shiroikuro_0_0.jpg",
+   "bytes": 80117,
+   "sha256": "c19dc198eba31b69abcc03cbc89b08c38d116940f325f0fd097ac14ec0905f20"
+  },
+  {
+   "path": "10_Source_Archives/community/angler-man-3d/angler game with gif animation_0.zip",
+   "bytes": 58286469,
+   "sha256": "fc749c49c50f3c2f8947b08649882ce66aef7275924657b01143d397b178b168"
+  },
+  {
+   "path": "10_Source_Archives/community/angler-man-3d/angler game.zip",
+   "bytes": 56935353,
+   "sha256": "2d5b34ead68f483ccc56e7352e5d8f031cebd8aa125a63a22b70ddc7c24f5153"
+  },
+  {
+   "path": "10_Source_Archives/community/angler-man-3d/angler3.gif",
+   "bytes": 1614078,
+   "sha256": "251d7eef57db17f7adb7cd01746a04f0e464e87ff66a275f7a81e3cd0ac9489a"
+  },
+  {
+   "path": "10_Source_Archives/community/angler-man-3d/angler_0.gif",
+   "bytes": 1614078,
+   "sha256": "251d7eef57db17f7adb7cd01746a04f0e464e87ff66a275f7a81e3cd0ac9489a"
+  },
+  {
+   "path": "10_Source_Archives/community/baby-rattle-0/BabyRattle_1.zip",
+   "bytes": 1151594,
+   "sha256": "60cb937f23ced3d2fca3b8515dc0001bee16419418ef9e855a8e625c85fcea60"
+  },
+  {
+   "path": "10_Source_Archives/community/baby-rattle-0/babyRattle_0.png",
+   "bytes": 52802,
+   "sha256": "09c05ee3e8a8a3763393054e147881c8a1754bf7aea4bc379a317d7c3bf1a14d"
+  },
+  {
+   "path": "10_Source_Archives/community/bartender/bartender-IK.blend",
+   "bytes": 9305312,
+   "sha256": "2ce1099d1c4eccf245613a65a52d64cd5be9a686402e5c2b3d1d8d089d8fe969"
+  },
+  {
+   "path": "10_Source_Archives/community/bartender/bartender1.png",
+   "bytes": 790545,
+   "sha256": "505ff6f01723b940d3530a4f3ff984adc776bbc1cceb657be976930d16acb93d"
+  },
+  {
+   "path": "10_Source_Archives/community/base-human-models-low-poly/human.zip",
+   "bytes": 97557,
+   "sha256": "cc08de6b1a594132f6e82ad017e33edb2cfa525334ee39725275ef3803dd74d7"
+  },
+  {
+   "path": "10_Source_Archives/community/base-human-models-low-poly/humans.jpg",
+   "bytes": 11717,
+   "sha256": "2f75d0a1d881269ce770893e8767daa42e1be056c7733f8045ab4a3fa8707eb7"
+  },
+  {
+   "path": "10_Source_Archives/community/beast-02/beast02.zip",
+   "bytes": 2627606,
+   "sha256": "fba61edf744e78a605573c67b37c6bce690c38d099c31fcbfaafc4a243e68ba6"
+  },
+  {
+   "path": "10_Source_Archives/community/beast-02/render1_1.png",
+   "bytes": 286700,
+   "sha256": "90e69659160d986f4d3b01a758d4850b8588b821f64e54fc66eaff6c068179d1"
+  },
+  {
+   "path": "10_Source_Archives/community/bone-golem/Bone_Club.zip",
+   "bytes": 93213,
+   "sha256": "3f8919dec68941d675001c4a9535ee708010bc6f128ea88a472a26b9e6844f55"
+  },
+  {
+   "path": "10_Source_Archives/community/bone-golem/Bone_Golem_OBJ.zip",
+   "bytes": 503602,
+   "sha256": "85feb2ed5b2e04b48f357dde0b8171ab964a5f209c00871a87a3e6b0f699306f"
+  },
+  {
+   "path": "10_Source_Archives/community/bone-golem/render07.png",
+   "bytes": 296898,
+   "sha256": "7acc533ad513d736a51fd3b5d1465ac2bdd95cd40511fb24323b13561a1c8dc7"
+  },
+  {
+   "path": "10_Source_Archives/community/bone-golem/render_03.png",
+   "bytes": 230631,
+   "sha256": "ec83a06e22e24df15ab3fc6a8492d8c4968900dda26e66737585d45dda1c76c0"
+  },
+  {
+   "path": "10_Source_Archives/community/bone-golem/render_06.png",
+   "bytes": 415175,
+   "sha256": "7cd6eaabd9f442194d65ad9de667a8d9e181db088bec4482dabece7a352ebcf1"
+  },
+  {
+   "path": "10_Source_Archives/community/cartoon-zombie-rigged/Zombie_low.zip",
+   "bytes": 1315125,
+   "sha256": "ae8e033d820d50b58225430a2ec800fbe9d2240b121652a7ba9814b759428eb3"
+  },
+  {
+   "path": "10_Source_Archives/community/cartoon-zombie-rigged/untitled2_2.png",
+   "bytes": 246879,
+   "sha256": "655b430eb157857f446004ad8e36b2fe80bc029ab8c543dbfabf298b7ee6c83d"
+  },
+  {
+   "path": "10_Source_Archives/community/cartoon-zombie-rigged/untitled3.png",
+   "bytes": 260804,
+   "sha256": "590194abbbdafe6f582db5ad7c0a7804ad8464ae077a522aceae68c39d9607a1"
+  },
+  {
+   "path": "10_Source_Archives/community/cartoon-zombie-rigged/untitled4.png",
+   "bytes": 270243,
+   "sha256": "2afe661d486353205d6045879931d4406dbf14f0a4f006a6cda5af56fa9e331f"
+  },
+  {
+   "path": "10_Source_Archives/community/cemetery/cemetery.zip",
+   "bytes": 3842,
+   "sha256": "e50441acfe9adb9af5570c6f831a389608f01f3a2633e68f5915364103a53d2c"
+  },
+  {
+   "path": "10_Source_Archives/community/cemetery/grave1.jpg",
+   "bytes": 5698,
+   "sha256": "00feb95e4346597aa4eb6234664f263b228b61ebf86db6c884522dfaec64442d"
+  },
+  {
+   "path": "10_Source_Archives/community/cemetery/grave2.jpg",
+   "bytes": 5904,
+   "sha256": "c6afee92c4ce5db84d07df7ed090ae9e190cf7b8fbff4c63f071dd0b0fc33c65"
+  },
+  {
+   "path": "10_Source_Archives/community/cemetery/grave3.jpg",
+   "bytes": 7214,
+   "sha256": "c109e2092e1cd0f745fa3aa70129a80ce6fd02e87e45ac19b22e0437d69a8a64"
+  },
+  {
+   "path": "10_Source_Archives/community/cemetery/grave4.jpg",
+   "bytes": 7097,
+   "sha256": "8ba5168405adc255dbf6d6f586f89b3db9b5557def81c374bde5e7e1667de636"
+  },
+  {
+   "path": "10_Source_Archives/community/cemetery/grave5.jpg",
+   "bytes": 10110,
+   "sha256": "be2990cf235d0ae956023d4699cae348ec53c743429e5eeb470801c76c11d721"
+  },
+  {
+   "path": "10_Source_Archives/community/cemetery/grave6.jpg",
+   "bytes": 10562,
+   "sha256": "7523609741c31bcd13019e1cf914cd5e12f123e2f0dc57f9de36e59c838e0445"
+  },
+  {
+   "path": "10_Source_Archives/community/cemetery/preview_3_1.jpg",
+   "bytes": 14483,
+   "sha256": "699f8dcc9fec5a75bc20de6aa2c23a0989f9bcc2646a097c1429cc67c511f241"
+  },
+  {
+   "path": "10_Source_Archives/community/chicken-animated/chicken.png",
+   "bytes": 355847,
+   "sha256": "4654ffbcdaeef1d59ba2cb9ebc4ba073b0a0a02e1bdb1236527728813b428bcb"
+  },
+  {
+   "path": "10_Source_Archives/community/chicken-animated/chicken_0.zip",
+   "bytes": 6214921,
+   "sha256": "0e958040fdb855c192903657d8a9da2d95cf17ea23165676bae2ae1454baa284"
+  },
+  {
+   "path": "10_Source_Archives/community/chicken-animated/chicken_thumb.jpg",
+   "bytes": 450898,
+   "sha256": "b9acb88fa349d4f13258fbb5d4138e9d0e2ef8e331b8c4c8cd543ac38d7225ae"
+  },
+  {
+   "path": "10_Source_Archives/community/coffin-0/coffin_001.zip",
+   "bytes": 1463209,
+   "sha256": "544d027bf87ab16baa9da32b0931422a7ab5281a9a97d415ec596fe2471afd70"
+  },
+  {
+   "path": "10_Source_Archives/community/coffin-0/preview_001_2.png",
+   "bytes": 206168,
+   "sha256": "ddfd0ef87bf32c49ade0e21a7d6f5e1acdd77b2e3340256300079f1994164e09"
+  },
+  {
+   "path": "10_Source_Archives/community/coffin-0/preview_002_2.png",
+   "bytes": 154126,
+   "sha256": "1a78dcbe1634d1779f7f938b9de6189fba89d390f929bcadeb4f4d7c7e35231d"
+  },
+  {
+   "path": "10_Source_Archives/community/creature-rat/rat_1.blend",
+   "bytes": 1133220,
+   "sha256": "ddda3ba2d3017e077514d43fa404f89c7d4da13d78b1155ee9e0162829caba6c"
+  },
+  {
+   "path": "10_Source_Archives/community/creature-rat/rat_render_3.png",
+   "bytes": 252459,
+   "sha256": "71fcbf472d39eb120e4559ee4375a6487c6d37e88164c8fb5cb98d46477e6456"
+  },
+  {
+   "path": "10_Source_Archives/community/divers-helmet/Bronze.png",
+   "bytes": 1514257,
+   "sha256": "20e9016e3f8063090659360f506a31d08abb8c102d6e0b4125da113290d4ff1c"
+  },
+  {
+   "path": "10_Source_Archives/community/divers-helmet/Chaos.png",
+   "bytes": 1416717,
+   "sha256": "006ae396e8ff8c011c65116f4d7f764a9a54e7d6c9292d33736fc7df48617456"
+  },
+  {
+   "path": "10_Source_Archives/community/divers-helmet/Diving_Helmet.obj",
+   "bytes": 549408,
+   "sha256": "3fd3675d92d22865b20268d8b89568313d4be65840d2ac1e4ec2988f86d89b9c"
+  },
+  {
+   "path": "10_Source_Archives/community/divers-helmet/Metal_Render.png",
+   "bytes": 2458464,
+   "sha256": "e20669e959453c700a3363556e9b750464559c02500beff84334f5fde0554e3a"
+  },
+  {
+   "path": "10_Source_Archives/community/divers-helmet/Order.png",
+   "bytes": 1590325,
+   "sha256": "0f433959636a05ad3c285690519800726cf942a6bcb2d3f03ebf8d0af9b06eb2"
+  },
+  {
+   "path": "10_Source_Archives/community/divers-helmet/Oxidized.png",
+   "bytes": 1492546,
+   "sha256": "64ae912386278aa84edb1ed293a28c7b8d13053f8a789814a18a3969c9eec561"
+  },
+  {
+   "path": "10_Source_Archives/community/divers-helmet/Rainbow_render.png",
+   "bytes": 2474422,
+   "sha256": "60506104df23f39386443a925d559934ae2743255a532822690b3cd5e7ff9040"
+  },
+  {
+   "path": "10_Source_Archives/community/divers-helmet/Solid_Render.png",
+   "bytes": 1387101,
+   "sha256": "c58e38d42fd4ac5623f9a1f344b789bc7dc84eb8953f2c3d71b213d1539c9fdd"
+  },
+  {
+   "path": "10_Source_Archives/community/divers-helmet/Wire_Frame.png",
+   "bytes": 1586194,
+   "sha256": "684ee2a6d61febf98f0cbd376ae169e1a0308eb1b523c10f5c70188835be62fb"
+  },
+  {
+   "path": "10_Source_Archives/community/emotional-ghosts/happyghostv2_0.zip",
+   "bytes": 122079,
+   "sha256": "98513f3292db8434db74d8d2f9d551c11523b27c85fd556555bac3a878c42148"
+  },
+  {
+   "path": "10_Source_Archives/community/emotional-ghosts/sad_ghost.zip",
+   "bytes": 115489,
+   "sha256": "be718ac185b4a3f253e5f5ea86fb704896b89657c9648e027e9aef49e9d9227c"
+  },
+  {
+   "path": "10_Source_Archives/community/emotional-ghosts/screenshot_2026-02-17_114803_0.png",
+   "bytes": 160030,
+   "sha256": "df87634b2a1357db7295c5edfcaefa2e1d69e4195a962b4e23a1286e0a0576c0"
+  },
+  {
+   "path": "10_Source_Archives/community/emotional-ghosts/screenshot_2026-02-18_100323.png",
+   "bytes": 95649,
+   "sha256": "cc1083e08dab3c4328439cd5f015df758048d2c0d519a9f2bb3cd9d13a41c8a4"
+  },
+  {
+   "path": "10_Source_Archives/community/fancy-motorcycle/bike.blend",
+   "bytes": 1862904,
+   "sha256": "c8904dcd66ad02ca09ed160c114b30555657d5590940d2e19b70ae0b6dee5c14"
+  },
+  {
+   "path": "10_Source_Archives/community/fancy-motorcycle/bike.obj",
+   "bytes": 637347,
+   "sha256": "2b17d916f146c581faa421b76d2b79471ed09972171d1c394ac877552f2891dc"
+  },
+  {
+   "path": "10_Source_Archives/community/fancy-motorcycle/biken.png",
+   "bytes": 101473,
+   "sha256": "91877a230c214e0b8738043037d770b5676964da92fa95995a76509bbd731d71"
+  },
+  {
+   "path": "10_Source_Archives/community/first-aid-kit-3d/_first_aid_kit_3d_v1.1.zip",
+   "bytes": 492566,
+   "sha256": "c1dd2d49bfb9d19bc5d84362bcfa1e4a5e850d3cecf76b3b9bf3f48d4dc51a00"
+  },
+  {
+   "path": "10_Source_Archives/community/first-aid-kit-3d/first_aid_kit_3d_1.png",
+   "bytes": 284510,
+   "sha256": "90ec60b9bc73eb0bb4b6d88052284ed993a44266964194160071d596df4fe9f3"
+  },
+  {
+   "path": "10_Source_Archives/community/first-aid-kit-3d/first_aid_kit_3d_2.png",
+   "bytes": 45298,
+   "sha256": "d4b887154ededf64c22149bef29ca623951414067734d6b5d35138c30358aaa4"
+  },
+  {
+   "path": "10_Source_Archives/community/fishing-boat-low-poly/boatStand.jpg",
+   "bytes": 360491,
+   "sha256": "db9286768347a91ee5957c4bacb51919244a27472695aef5c46bf11915473df7"
+  },
+  {
+   "path": "10_Source_Archives/community/fishing-boat-low-poly/boatStand.zip",
+   "bytes": 161458,
+   "sha256": "f14f0ecc8bde59bae6d7a7f54a0948d2343a1dd3491e336cf7da8a9d829fa115"
+  },
+  {
+   "path": "10_Source_Archives/community/fishing-boat-low-poly/myBoat.png",
+   "bytes": 2048965,
+   "sha256": "3d4abe1c1da1dc7b6fd564340873ca0c9d884f62406b083678a1d8dd46758182"
+  },
+  {
+   "path": "10_Source_Archives/community/fishing-boat-low-poly/myBoat.zip",
+   "bytes": 1082489,
+   "sha256": "40ecb3e518349cf94581c5e0bc4755478d1d50928e155206fa52ca7e58d81258"
+  },
+  {
+   "path": "10_Source_Archives/community/forest-monster/forest-monster_0.7z",
+   "bytes": 24888014,
+   "sha256": "3378edfe2441d1cee93feeeb6e045b9ff0c700d85b398dfa6c29c83f7e696a5e"
+  },
+  {
+   "path": "10_Source_Archives/community/forest-monster/prom2.png",
+   "bytes": 340293,
+   "sha256": "c78d1fbabead2f1d761dd7943f211f2be68979da311a5976c99375c3bc9a133c"
+  },
+  {
+   "path": "10_Source_Archives/community/free-low-poly-vehicles-pack/free_low_poly_vehicles_pack_by_rgsdev.zip",
+   "bytes": 1443472,
+   "sha256": "9091e478bd211a7cf8b562f04e8f061a2188d323e2fa0878f3f1641e5e67c800"
+  },
+  {
+   "path": "10_Source_Archives/community/free-low-poly-vehicles-pack/low_poly_cars_pack_render_1.png",
+   "bytes": 2504376,
+   "sha256": "3500b342b89a097a8ad355ec435a2493ae78f8db961c8cc311e24fca295937c9"
+  },
+  {
+   "path": "10_Source_Archives/community/free-low-poly-vehicles-pack/low_poly_cars_pack_render_2.png",
+   "bytes": 2529131,
+   "sha256": "3f503b96abe44b70bfe50e71d1c21f91057f5c79501f046dc51989cbdb3d0225"
+  },
+  {
+   "path": "10_Source_Archives/community/free-low-poly-vehicles-pack/low_poly_cars_pack_render_3.png",
+   "bytes": 2204067,
+   "sha256": "c11650c5e22dc5ed6f5a5cd5e87e6de84bbaca44ea4b9e9f4f7a69bbef6a00fc"
+  },
+  {
+   "path": "10_Source_Archives/community/free-necropoly-graveyard-halloween-exterior-kit/1950_0.jpg",
+   "bytes": 340011,
+   "sha256": "13817767524ae60a43ef192eaaee8b4fcbac2fed2166c3cd2bcb926d8b14ec6c"
+  },
+  {
+   "path": "10_Source_Archives/community/free-necropoly-graveyard-halloween-exterior-kit/fbx_4.zip",
+   "bytes": 5774542,
+   "sha256": "22a92531feb287db6e57259385417c0fb487781c68a91bfab1880535aa867a2d"
+  },
+  {
+   "path": "10_Source_Archives/community/free-necropoly-graveyard-halloween-exterior-kit/image_003_0000.jpg",
+   "bytes": 373415,
+   "sha256": "704ba9d796dcc217649fc16e38d9acf05ffa632016dce67d455dc6a71d760c56"
+  },
+  {
+   "path": "10_Source_Archives/community/free-necropoly-graveyard-halloween-exterior-kit/image_015_0100.jpg",
+   "bytes": 386776,
+   "sha256": "8d70438c40b1c378e19d87bd1ef98b40fc7b8a473208cf7556609b6c8b456d3a"
+  },
+  {
+   "path": "10_Source_Archives/community/free-necropoly-graveyard-halloween-exterior-kit/screenshot_2021-10-22_14-19-29.jpg",
+   "bytes": 76771,
+   "sha256": "4b1b12c03ec9246f4f7e094afbf209f516cd573968ca1df62b875812decb8f0b"
+  },
+  {
+   "path": "10_Source_Archives/community/free-necropoly-graveyard-halloween-exterior-kit/screenshot_2021-10-22_14-23-01.jpg",
+   "bytes": 47288,
+   "sha256": "5aa7441cc90e958b2743cc94e2f630d79919653583ea1f52466a193ad5c8d55f"
+  },
+  {
+   "path": "10_Source_Archives/community/free-necropoly-graveyard-halloween-exterior-kit/screenshot_2021-10-22_14-39-16.jpg",
+   "bytes": 66730,
+   "sha256": "26391bab7619e73e99b82809b560d901921ec49f8d8bdb6114e4198a8927cefd"
+  },
+  {
+   "path": "10_Source_Archives/community/free-necropoly-graveyard-halloween-exterior-kit/screenshot_2021-10-22_14-40-37.jpg",
+   "bytes": 95137,
+   "sha256": "b0c26ecc1d137b2c1297a08ea175a483bdb5ef1c627203f5c1d8d4e430aa48d5"
+  },
+  {
+   "path": "10_Source_Archives/community/free-necropoly-graveyard-halloween-exterior-kit/screenshot_2021-10-22_15-25-03.jpg",
+   "bytes": 117457,
+   "sha256": "b141a2c0281318b6791f736ea15b61ced3f13d496e3328bcb1d2a682c2c9e79b"
+  },
+  {
+   "path": "10_Source_Archives/community/free-necropoly-graveyard-halloween-exterior-kit/screenshot_2021-10-22_15-25-58.jpg",
+   "bytes": 180624,
+   "sha256": "6210bc6a6024452ff2fd9047b17feb5a2fe7abe11c79d921ba636d33b69ff530"
+  },
+  {
+   "path": "10_Source_Archives/community/free-necropoly-graveyard-halloween-exterior-kit/screenshot_2021-10-25_15-22-32.jpg",
+   "bytes": 398611,
+   "sha256": "3e9875b7fcf6ce6d4d703d1b07975f47efc9000714c08f8f1d964850b310346c"
+  },
+  {
+   "path": "10_Source_Archives/community/free-necropoly-graveyard-halloween-exterior-kit/screenshot_2021-10-27_14-40-39.jpg",
+   "bytes": 151025,
+   "sha256": "e84b9e1443d8d5e9718e7a35657521adbc82e49a524241789c2853c9f7b64824"
+  },
+  {
+   "path": "10_Source_Archives/community/free-necropoly-graveyard-halloween-exterior-kit/screenshot_2021-10-27_14-40-49.jpg",
+   "bytes": 137910,
+   "sha256": "a0f13b97d53d2a9f5cd5234a437571ea1faf7f53421afe063597082c8f9e6f6c"
+  },
+  {
+   "path": "10_Source_Archives/community/ghost-4/Ghost.blend",
+   "bytes": 494320,
+   "sha256": "e361ecd9007a6d8d1e73dd8712b9510de252ba8100bb3cbd27dc49411161d6e9"
+  },
+  {
+   "path": "10_Source_Archives/community/ghost-4/Screenshot 2019-03-20 at 8.48.14 PM.png",
+   "bytes": 153682,
+   "sha256": "42d840a021b9bc665c33daf63d87e4e5eaec9a1bb5caa3ffde65229ecfebacf8"
+  },
+  {
+   "path": "10_Source_Archives/community/ghost-lady-model-untextured/ghost_2.zip",
+   "bytes": 212848,
+   "sha256": "fbfa7f29a3ff17835b58fe93a4e1b4f90695ef30fcdc8deb1d85df48ddbaa153"
+  },
+  {
+   "path": "10_Source_Archives/community/ghost-lady-model-untextured/snimok_ekrana_950.png",
+   "bytes": 20886,
+   "sha256": "93e80c59b99a10bb387786f5b2ede012174e5f3936eb7735498af9174640a719"
+  },
+  {
+   "path": "10_Source_Archives/community/graveyard-and-crypt/graveyard2x.jpg",
+   "bytes": 47519,
+   "sha256": "12de3be2fdfec8480da0665ebfbfee20c533289039b7a34f82b5c69815b5aa33"
+  },
+  {
+   "path": "10_Source_Archives/community/graveyard-and-crypt/graveyard_0.zip",
+   "bytes": 4133778,
+   "sha256": "c47221813780d17e161e3b7fab280338671b1b4b4028911ea56efd5bb56f91ad"
+  },
+  {
+   "path": "10_Source_Archives/community/halloween-props/godotpreview_2_2.png",
+   "bytes": 568897,
+   "sha256": "abda359e48123819162d2bef75846251b2262c3894378acc358066116d94b31f"
+  },
+  {
+   "path": "10_Source_Archives/community/halloween-props/godotpreview_3_1.png",
+   "bytes": 361378,
+   "sha256": "3ac83de8152e98ec770c72be674535a718105cb5e8c709bc1c5e14a37a319f00"
+  },
+  {
+   "path": "10_Source_Archives/community/halloween-props/godotpreview_9.png",
+   "bytes": 321508,
+   "sha256": "575afcb40f837993a9fe8215345227f0f8490f48df9eadd41e54f9f3b7428611"
+  },
+  {
+   "path": "10_Source_Archives/community/halloween-props/halloweenpropassets_fbx_gltf_blend.zip",
+   "bytes": 54354051,
+   "sha256": "6a5596f62c255b145b713723e77306102ad593f38cc0519a40bc9d8105547926"
+  },
+  {
+   "path": "10_Source_Archives/community/halloween-props/render_1_6.png",
+   "bytes": 1068402,
+   "sha256": "f0a7abfc72d5137888c241d59ddef28406f58ea87a7aba70f3cb17dc8754cc3c"
+  },
+  {
+   "path": "10_Source_Archives/community/halloween-props/render_2_7.png",
+   "bytes": 1099277,
+   "sha256": "94d9fa40944b51048dda15f0c6d2194dd009d091da971ff31d52629c0b261674"
+  },
+  {
+   "path": "10_Source_Archives/community/halloween-props/render_3_5.png",
+   "bytes": 1137041,
+   "sha256": "547da966625cba8d050db5246aa0818346e385455b82945d0e2104fa3e928e98"
+  },
+  {
+   "path": "10_Source_Archives/community/halloween-props/render_4_5.png",
+   "bytes": 1182785,
+   "sha256": "8645af2fe5a7c9698778a7f1b5e01cf4aac9df2ee7e27eaf8396abfa0d30f8a1"
+  },
+  {
+   "path": "10_Source_Archives/community/halloween-props/render_5_2.png",
+   "bytes": 1029636,
+   "sha256": "b53dde29611d51ae4ff6fdb57af00e4dddbc8a2cf562d1e17048d896f8f26431"
+  },
+  {
+   "path": "10_Source_Archives/community/halloween-props/thumbnail_29.png",
+   "bytes": 361427,
+   "sha256": "d162b7d290cad51a3f9105caf4371da598ab6e57425b87166833cef2e20ec887"
+  },
+  {
+   "path": "10_Source_Archives/community/horror-sci-fi-3d-map-kit/sci_map_obj.zip",
+   "bytes": 4723744,
+   "sha256": "398f2729cde3465c565fb998945192cd1e813f46ae528f86befcab35058cd20a"
+  },
+  {
+   "path": "10_Source_Archives/community/horror-sci-fi-3d-map-kit/sci_maps_1.jpg",
+   "bytes": 156594,
+   "sha256": "070570a57e0d7731fb70e52c4d1c1f834d122a50a9aac33a0364759ad120d202"
+  },
+  {
+   "path": "10_Source_Archives/community/horror-sci-fi-3d-map-kit/sci_maps_2.jpg",
+   "bytes": 189285,
+   "sha256": "63402e8b6f6d639375d3be24f73ae0c4cbe6d686ed9801978adf479adaf3e8a9"
+  },
+  {
+   "path": "10_Source_Archives/community/horror-sci-fi-3d-map-kit/sci_maps_3.jpg",
+   "bytes": 161977,
+   "sha256": "e8d433f9177a507d568942ccccccf27770ab2d476dd638708fdc53051280280d"
+  },
+  {
+   "path": "10_Source_Archives/community/horror-sci-fi-3d-map-kit/sci_maps_4.jpg",
+   "bytes": 172505,
+   "sha256": "7c96b8b6ef829ed618144c35735cbfda0f5c25999d99011d920a1119f907e248"
+  },
+  {
+   "path": "10_Source_Archives/community/horror-sci-fi-3d-map-kit/sci_maps_5.jpg",
+   "bytes": 143990,
+   "sha256": "8f85e0f533fd315ba2aaf635292fdcc45824588359a216d4e0531961ebd345e8"
+  },
+  {
+   "path": "10_Source_Archives/community/imp-0/Imp.zip",
+   "bytes": 994735,
+   "sha256": "d7d702221fb226b3e23edf5216e574901c111e3037c6dd3ee4b4f45f0efaf67e"
+  },
+  {
+   "path": "10_Source_Archives/community/imp-0/Screenshot 2017-07-25 22.55.19.png",
+   "bytes": 482107,
+   "sha256": "8bfdd1eaf7d866f425a3c9d152578b33f3c8eeb773f1cc50b9169a1a388d6c4c"
+  },
+  {
+   "path": "10_Source_Archives/community/imp-0/Screenshot 2017-07-25 22.55.55.png",
+   "bytes": 485102,
+   "sha256": "518192068d97a9064aebad7c7da66bb56a29ce2839eca408c7e8a6171eeef66c"
+  },
+  {
+   "path": "10_Source_Archives/community/imp-0/imp_pbr.zip",
+   "bytes": 2680886,
+   "sha256": "873a1b6e3cf8c45d5436c2f1c034a8c03fb40592a1cfa938fc4953e052f2e6f4"
+  },
+  {
+   "path": "10_Source_Archives/community/imp-0/render2_2.png",
+   "bytes": 62332,
+   "sha256": "490edc19169c5310cf4572e1b9f4d2c3fd531b5b19be217018b4f98aecb254ee"
+  },
+  {
+   "path": "10_Source_Archives/community/imp-0/render3_0.png",
+   "bytes": 117355,
+   "sha256": "8f6c1cc21e4d290832adbc84a8255a47fc2c41fa159c904dade7e84327be93a5"
+  },
+  {
+   "path": "10_Source_Archives/community/jetty/jetty.7z",
+   "bytes": 4487633,
+   "sha256": "d836260ceb011888bcd808c38a0ecc8b5850e7dc9c991e2e6a2c90dad765b66f"
+  },
+  {
+   "path": "10_Source_Archives/community/jetty/jetty.jpg",
+   "bytes": 157653,
+   "sha256": "760dc07c2a7b9d44118874fe07dde7cdd998e14af1a9441c2f14e04fe6315935"
+  },
+  {
+   "path": "10_Source_Archives/community/low-poly-ghost-0/lowpolyghost.zip",
+   "bytes": 120397,
+   "sha256": "7f6f77d10999b53f5cda5d6a88b8305b94638985a66ef76de1c629432aea73b5"
+  },
+  {
+   "path": "10_Source_Archives/community/low-poly-ghost-0/snapshot_230321195317.png",
+   "bytes": 76847,
+   "sha256": "1134f6452833922c55b449453b0773a36dcbc6d7741bf166be7948028180f868"
+  },
+  {
+   "path": "10_Source_Archives/community/low-poly-ghost/ghost1.png",
+   "bytes": 148893,
+   "sha256": "4153759b1e98dfda705c83ddfd23cbee637ddf5a9d942b64b663a2d0e332b7ec"
+  },
+  {
+   "path": "10_Source_Archives/community/low-poly-ghost/ghost_0.zip",
+   "bytes": 91836,
+   "sha256": "ef7cf3c7d41f7dc2d03f28227613b1bd4b7af970593e2ace6988e27244378ce5"
+  },
+  {
+   "path": "10_Source_Archives/community/low-poly-halloween-kit/example_scene.jpg",
+   "bytes": 2183362,
+   "sha256": "3dfa3aedb1ef81391aa3fcceef464a40fbf25de54ffc895a44ed9c378f9f25db"
+  },
+  {
+   "path": "10_Source_Archives/community/low-poly-halloween-kit/example_scene_2.jpg",
+   "bytes": 1637786,
+   "sha256": "5c1d0a88c86db361002510c9f25f9f25c02acb96997f0b3e326243ad5eca872f"
+  },
+  {
+   "path": "10_Source_Archives/community/low-poly-halloween-kit/example_scene_detail.jpg",
+   "bytes": 1609429,
+   "sha256": "17a7058ca964a2378e9d12c8b9e4ac482e89d919f8dd1b0f4a88d0247158beb2"
+  },
+  {
+   "path": "10_Source_Archives/community/low-poly-halloween-kit/free_halloween_kit_assetquest.zip",
+   "bytes": 8242033,
+   "sha256": "500a34a9c999a3b69f4f0dd0f3ad619800c982ac2b45084fbae6f8b15fe14ae6"
+  },
+  {
+   "path": "10_Source_Archives/community/low-poly-halloween-kit/thumb_overview.jpg",
+   "bytes": 1131784,
+   "sha256": "23aaa662a6c649c0814a7202f689a52236b5e2251c2c3075144a80052d5e9092"
+  },
+  {
+   "path": "10_Source_Archives/community/low-poly-shark/shark.blend",
+   "bytes": 517964,
+   "sha256": "66a0215fdc613c6af124d48f6a868b0c22e8a1986861956a5c89abc0bbd3c81f"
+  },
+  {
+   "path": "10_Source_Archives/community/low-poly-shark/shark.png",
+   "bytes": 29528,
+   "sha256": "58d65f605aedae38879b1074a4f71c007d808d7865fcb93aedb367fc2c6c9407"
+  },
+  {
+   "path": "10_Source_Archives/community/low-poly-werewolf/lobisomem.zip",
+   "bytes": 584523,
+   "sha256": "14f6dce5ea71b5b5e4bb4e86ef0fee2418303bd7685a592d79f19190399d9b70"
+  },
+  {
+   "path": "10_Source_Archives/community/low-poly-werewolf/sem_titulo_0.jpg",
+   "bytes": 22083,
+   "sha256": "b1594c2e8f191ba3fb8a88a993577ffe3919244e9097eaed258195aafb4ad040"
+  },
+  {
+   "path": "10_Source_Archives/community/lowpoly-boy-1/Blender_ [C__Users_Gwyneth_Desktop_Students_Boy1.blend] 4_10_2019 12_58_38 PM.png",
+   "bytes": 9511,
+   "sha256": "f0fa8ce06a18b1ea232487cc08e93fb9acb45fa48f1917c3e1e695e7b17fae26"
+  },
+  {
+   "path": "10_Source_Archives/community/lowpoly-boy-1/Boy1.blend",
+   "bytes": 585456,
+   "sha256": "651d893562dbe9d7cc425a0d78ea9a173dc38da5d0e81658420ca27420f45144"
+  },
+  {
+   "path": "10_Source_Archives/community/lowpoly-girl-1/Blender_ [C__Users_Gwyneth_Desktop_Students_Lowpolygirl.blend] 4_12_2019 10_52_47 AM.png",
+   "bytes": 11611,
+   "sha256": "7391f7b36536b0256fea8f8ecdfaea864b122b99de56ca38804e55412a3121e7"
+  },
+  {
+   "path": "10_Source_Archives/community/lowpoly-girl-1/Lowpolygirl.blend",
+   "bytes": 601468,
+   "sha256": "55a07a26549da1ab7bce306736302790fb26466268870d2216f5af79398d802f"
+  },
+  {
+   "path": "10_Source_Archives/community/lowpolykid/Low_Poly Child-Character.zip",
+   "bytes": 1312465,
+   "sha256": "5132ebb7b59307d4036967af9be32bf07dbeb7a0e12da8a65be4bef0f6f12407"
+  },
+  {
+   "path": "10_Source_Archives/community/lowpolykid/Preview_211.png",
+   "bytes": 55177,
+   "sha256": "82891a137019cf58f848efdf2efaa912b2e6c142d36177f25c48faffb33b3a21"
+  },
+  {
+   "path": "10_Source_Archives/community/lowpolykid/Running_with_Lantern.png",
+   "bytes": 188458,
+   "sha256": "7da8f3048bb3c290335ddfb688004240a80ff590e8f04915dd5b21de693c47db"
+  },
+  {
+   "path": "10_Source_Archives/community/lowpolykid/T-Pose.png",
+   "bytes": 190733,
+   "sha256": "1696830c93a2673b15626bafea403c8d1510d009b6ccbda3a180c54b85183fff"
+  },
+  {
+   "path": "10_Source_Archives/community/lowpolykid/Walking_Animation.png",
+   "bytes": 195594,
+   "sha256": "f9c79a999dad362bdbb708f585ceb1eb51a7b62bf26cc73f1e814e71c97c0230"
+  },
+  {
+   "path": "10_Source_Archives/community/lowpolykid/Walking_with_Lantern.png",
+   "bytes": 187091,
+   "sha256": "92729bcbc0c8c0fa1c003a90f8dd71dba783cd26cbb928aa4d492c6ed94a07bf"
+  },
+  {
+   "path": "10_Source_Archives/community/male-city-zombie-ready-for-use-in-game-engines/34343_2.png",
+   "bytes": 220717,
+   "sha256": "455bcca8a379c3e1321d0e3ee1a525ac49b99476ae37664b5fd097fdc3302469"
+  },
+  {
+   "path": "10_Source_Archives/community/male-city-zombie-ready-for-use-in-game-engines/Male City Zombie.7z",
+   "bytes": 4406674,
+   "sha256": "2858c0c4968740b372108afc64ba009ef4d0e0425edbb5dc3dc50d46f4d0a661"
+  },
+  {
+   "path": "10_Source_Archives/community/modular-rpg-characters/modular_characters_preview.png",
+   "bytes": 864900,
+   "sha256": "55153545666fb1a7fb41d9257df9874d68e1260fc4ae0aebbc4b9e85e644d1bb"
+  },
+  {
+   "path": "10_Source_Archives/community/modular-rpg-characters/modular_rpg_characters.7z",
+   "bytes": 16600670,
+   "sha256": "ef53003c6b29798a634fb27a3f9fc3181a2c02b217689744f2944fc5fcc0fd99"
+  },
+  {
+   "path": "10_Source_Archives/community/modular-rpg-characters/modular_rpg_characters_ik_rig_for_animating.7z",
+   "bytes": 1239677,
+   "sha256": "5e97fcbb17c23c6d84e085a54ea32c8a4fe0ee471a1d9b41bff9dead40e75aaf"
+  },
+  {
+   "path": "10_Source_Archives/community/modular-wooden-docks/godot_v4.2.1-stable_win64_7t2tlu3wxr.png",
+   "bytes": 1973279,
+   "sha256": "c15fca86b03115a15d23d17934687e8a8d0f70fdd7f0a50bb2741db392fbff50"
+  },
+  {
+   "path": "10_Source_Archives/community/modular-wooden-docks/godot_v4.2.1-stable_win64_kknc0mqbkc.png",
+   "bytes": 2008685,
+   "sha256": "a9ea8a0b889af3dec6db619d08465da627c3d7ef31beb522a17636f105138c03"
+  },
+  {
+   "path": "10_Source_Archives/community/modular-wooden-docks/render1_21.png",
+   "bytes": 1321842,
+   "sha256": "85773ddbdffba48d36b8c9b510deaff933f34a1e3e40f12eee30e8330bd51dc9"
+  },
+  {
+   "path": "10_Source_Archives/community/modular-wooden-docks/render2_23.png",
+   "bytes": 1296593,
+   "sha256": "0e1bfe9b211d129048346c3330079a7179b08a6b2a954d911d37c263cd07ae2a"
+  },
+  {
+   "path": "10_Source_Archives/community/modular-wooden-docks/woodendock_fbxgltftextures.zip",
+   "bytes": 95781949,
+   "sha256": "4841d8b3e09ac50048a665acb3884afd6d17b385761f1f0ec9205799dc4937ed"
+  },
+  {
+   "path": "10_Source_Archives/community/night-demon/demon.rar",
+   "bytes": 2509682,
+   "sha256": "999a9bc99b3f6628e851e1164599f85d9ac6345edd004067dc8ffadf6ed4aa99"
+  },
+  {
+   "path": "10_Source_Archives/community/night-demon/preview2_1.png",
+   "bytes": 154021,
+   "sha256": "e2ab9b95f322bb0db6058666b2cd931322ce2b051f9b8f3599c40882e3de13a2"
+  },
+  {
+   "path": "10_Source_Archives/community/night-demon/preview3.png",
+   "bytes": 116200,
+   "sha256": "7138aa76fc4123418e774d8efdb138ce6a6872d86b3752abbdbddb1d95e60129"
+  },
+  {
+   "path": "10_Source_Archives/community/night-demon/preview6.png",
+   "bytes": 137803,
+   "sha256": "4b6d8f90a26dff72711c4297a3dd2d2ffff88441ca313408527af3ccb3581631"
+  },
+  {
+   "path": "10_Source_Archives/community/ocean-trio/LifeBell.png",
+   "bytes": 291208,
+   "sha256": "a8dd176a5bdb185404a42cf2e437bcff3d2d3ae64d39095962f4eed3cf605dc0"
+  },
+  {
+   "path": "10_Source_Archives/community/ocean-trio/Ocean Trio.zip",
+   "bytes": 3929346,
+   "sha256": "80c3974f60843af618c7d088102a2bdcf2335a73b24d71a73ba4d451b9b1f4e0"
+  },
+  {
+   "path": "10_Source_Archives/community/ocean-trio/fish_7.png",
+   "bytes": 92934,
+   "sha256": "b0a841711ba059a41a2d57da08473d92b97a1047599b8036effe2397b8656471"
+  },
+  {
+   "path": "10_Source_Archives/community/ocean-trio/octopus.png",
+   "bytes": 270771,
+   "sha256": "e8bf02ae978141684b2e352ff7ef81045173dffeb900c4aeb543ee683240af6b"
+  },
+  {
+   "path": "10_Source_Archives/community/old-city-couple/oldcitycouple.blend",
+   "bytes": 738325,
+   "sha256": "f67007e62ca2abdf6d738f0100795467a1f9835cdd15b846957f11dae519e5a6"
+  },
+  {
+   "path": "10_Source_Archives/community/old-city-couple/oldcitycouple.png",
+   "bytes": 16868,
+   "sha256": "d656ee468534732ad0e72b4d30abb26e7fdfb49227fefc6f9606f92dac599734"
+  },
+  {
+   "path": "10_Source_Archives/community/patrol-boat/pt-boat-render_1.PNG",
+   "bytes": 58902,
+   "sha256": "dffe02eccb585b4e34e25ed73a0f894aa1d752ba87bc435ce75ea693037a31a4"
+  },
+  {
+   "path": "10_Source_Archives/community/patrol-boat/pt-boat_3.blend",
+   "bytes": 1066424,
+   "sha256": "ef19f514a167c554a00fd980aefce0af32b814b97e96f1513fb4301579cbd853"
+  },
+  {
+   "path": "10_Source_Archives/community/rescue-helicopter-low-poly/Screenshot_20180310_234401.png",
+   "bytes": 247124,
+   "sha256": "a7659ba7aca7337c6f8867f5af948efef78972eaecf5bd40e1f46b84f8afbb62"
+  },
+  {
+   "path": "10_Source_Archives/community/rescue-helicopter-low-poly/rescue_helicopter_free_low_poly_model.gltf_.zip",
+   "bytes": 111426,
+   "sha256": "4bc8c1f459f54b5d9e3873d6b7eae1327934a6dfbe3dc70c0848696560c207ea"
+  },
+  {
+   "path": "10_Source_Archives/community/shark-low-poly/Capture-0_12.png",
+   "bytes": 213798,
+   "sha256": "810252b8c6d30d1f85f8c024cd588d7fd2a00abb863970ee4dc5489ebcba599e"
+  },
+  {
+   "path": "10_Source_Archives/community/shark-low-poly/Capture_14.png",
+   "bytes": 351622,
+   "sha256": "7948ce339f0715ef2001bef45c63761eae0bc2c4efa2c04913c93c0e62680244"
+  },
+  {
+   "path": "10_Source_Archives/community/shark-low-poly/Shark.7z",
+   "bytes": 111137,
+   "sha256": "ba34cb45e13f7ea9669921cf5f26b1a6a2613b210fae177e89f4fa61591e3dbd"
+  },
+  {
+   "path": "10_Source_Archives/community/simple-helicopter/Helicopter.zip",
+   "bytes": 620025,
+   "sha256": "30e684f3b71703d239d6418e728fc86ab7812e1e553bed67ba133f730f3109ff"
+  },
+  {
+   "path": "10_Source_Archives/community/simple-helicopter/helicopter.png",
+   "bytes": 63022,
+   "sha256": "4f927125aeb05193f571cf013da31e448096e7d2a5e02d62b8fe43b9f717b57f"
+  },
+  {
+   "path": "10_Source_Archives/community/simple-rowboat/boat.obj",
+   "bytes": 35577,
+   "sha256": "0cbfd1b4bae0afa5b52be68eb92e0141076fbf79a23cd63c65bae73d9507de82"
+  },
+  {
+   "path": "10_Source_Archives/community/simple-rowboat/boaticon.png",
+   "bytes": 27179,
+   "sha256": "9e3f25b17d57f139a80b98902e2a6a4ba3fe5d65b09d2e57a3153c9c0217d353"
+  },
+  {
+   "path": "10_Source_Archives/community/simple-wood-boat/boat.PNG",
+   "bytes": 19043,
+   "sha256": "24debf5d45d2bd5417141779b6eeb704439065344a0e9c87db71f4378ce800a9"
+  },
+  {
+   "path": "10_Source_Archives/community/simple-wood-boat/woodBoat_1.blend",
+   "bytes": 524452,
+   "sha256": "457940efe6fe715a7010ee77d9dd4b23b1683c304733aa0bb8ae20567dd2ff86"
+  },
+  {
+   "path": "10_Source_Archives/community/skeleton-with-rig/fgc_skeleton.blend",
+   "bytes": 1748720,
+   "sha256": "0ba13c9f0c2af50aafb317f450a92083f7d08ece67c3ecc9a2c64eac13257926"
+  },
+  {
+   "path": "10_Source_Archives/community/skeleton-with-rig/mannyfull.jpg",
+   "bytes": 7510,
+   "sha256": "efb0feea4b97d558c009db16ae09e1916b9a5843d426f45099a2820ff9f23f7d"
+  },
+  {
+   "path": "10_Source_Archives/community/stone-coffin/Stone coffin.7z",
+   "bytes": 1004262,
+   "sha256": "086dcf19d7d0db4af8c57a710e7d8e980e48571cbe2ac638a8b072568540c38d"
+  },
+  {
+   "path": "10_Source_Archives/community/stone-coffin/preview_101.jpg",
+   "bytes": 552872,
+   "sha256": "de92c48f05cc6a91771c09af79a377ebec779ad2317f86f65aa5fefb40ce2159"
+  },
+  {
+   "path": "10_Source_Archives/community/thin-zombie-awake-zombie-asset/new_thin_zom.zip",
+   "bytes": 1621462,
+   "sha256": "ba9a8d2a444f36b77f838251103f2c9c3a3d570db3bf1e10fb38b80f4f480b40"
+  },
+  {
+   "path": "10_Source_Archives/community/thin-zombie-awake-zombie-asset/thin_pre.png",
+   "bytes": 130947,
+   "sha256": "53ccdb576398d3568c8d0a1e62b15345712a356cc20c639ee356b5a55d1a0b35"
+  },
+  {
+   "path": "10_Source_Archives/community/undead-male/faccia.jpg",
+   "bytes": 101582,
+   "sha256": "9c516fd31210204cbeae9f14d5d0dcca88535b14048a7fb2935cd40286a7ea8e"
+  },
+  {
+   "path": "10_Source_Archives/community/undead-male/renderfronten_scaled.png",
+   "bytes": 241648,
+   "sha256": "4b6da8c0bcf943dfe1e7b54125609a48378e9bf61f08be40c0399396480b85ff"
+  },
+  {
+   "path": "10_Source_Archives/community/undead-male/undead.zip",
+   "bytes": 935875,
+   "sha256": "99f6f7c3bb7962728ad06ef98f6e7759958e473137e9262f4c1304e5bd0a3c13"
+  },
+  {
+   "path": "10_Source_Archives/community/undead-squirrel-animated/squirrel2.png",
+   "bytes": 121400,
+   "sha256": "54da94d9eab685a45eeaf5d8ff26d90ffe233609c97526ff5dd20f0248c447cc"
+  },
+  {
+   "path": "10_Source_Archives/community/undead-squirrel-animated/undead-squirrel.png",
+   "bytes": 540017,
+   "sha256": "c3f9b71eb77ad80d81925de8b741f807573deb292dc6f1b8c365e63acb2a643a"
+  },
+  {
+   "path": "10_Source_Archives/community/undead-squirrel-animated/undead-squirrel_thumb1b.png",
+   "bytes": 94785,
+   "sha256": "ea9299035c4f400f0475d0d6b1d7c08ae61c07bb27398d56bd141cf5caa71bbb"
+  },
+  {
+   "path": "10_Source_Archives/community/undead-squirrel-animated/undeadsquirrell.zip",
+   "bytes": 3530676,
+   "sha256": "96e4c1c4581cbc2b2b65ef6cc24be09cc0059cafd5673b380d3b26fd2f6511cf"
+  },
+  {
+   "path": "10_Source_Archives/community/werewolf-0/werewolf_godot_export.zip",
+   "bytes": 3126371,
+   "sha256": "42f32ba94969cf852582260ba8acba636c93d2b5501e8d4c6fb657e27c86f5d7"
+  },
+  {
+   "path": "10_Source_Archives/community/werewolf-0/werewolf_preview.png",
+   "bytes": 158235,
+   "sha256": "1ba1c4aa2a3d57c7608a106c8bd26fd0a02ef333b4e3d0329bf1bbbe0c7e2899"
+  },
+  {
+   "path": "10_Source_Archives/dreamkit/itch-dreamkit-character-pack-monsters/Color_01.png",
+   "bytes": 6132,
+   "sha256": "1732705e39dc9f4ed6250c4e2f28f7f7546f684b84b3328bc0685d4f5b8efd9b"
+  },
+  {
+   "path": "10_Source_Archives/dreamkit/itch-dreamkit-character-pack-monsters/DioramaFree.zip",
+   "bytes": 891359,
+   "sha256": "d33b6ceeab9d7f2da23f0cf0c6ca888ce1cfe3b901d8208d4fe9cc2c418f2a51"
+  },
+  {
+   "path": "10_Source_Archives/kaykit/itch-kaykit-character-animations/kaykit-character-animations_Free_1.1.zip",
+   "bytes": 14858957,
+   "sha256": "65882f31f905ad2e953819648a59287cdeab8f623908d5ef701971d3758be20f"
+  },
+  {
+   "path": "10_Source_Archives/kaykit/itch-kaykit-forest/kaykit-forest_Free.zip",
+   "bytes": 6435630,
+   "sha256": "2ee83e63bb7695f2d884ec27ddf6fce020789a452e7d5c5b0bbdfc4f6ea1fc8c"
+  },
+  {
+   "path": "10_Source_Archives/kaykit/itch-kaykit-spooktober/KayKit Spooktober Seasonal Pack 1.1.zip",
+   "bytes": 6946078,
+   "sha256": "5fd3180b26d79cb3e8ed5d334aac80634fd9bd64051a695e4af4ef6da27f0004"
+  },
+  {
+   "path": "10_Source_Archives/kaykit/itch-mixed-bag-1/mixed-bag-1_Free.zip",
+   "bytes": 5692996,
+   "sha256": "65d0ff7cfe128b78d26b98f2e4797b7bd7c6371885455faed52c15d9d2c3ec60"
+  },
+  {
+   "path": "10_Source_Archives/kaykit/itch-mixed-bag-2/mixed-bag-2_Free.zip",
+   "bytes": 5729611,
+   "sha256": "8316aa3e6eb57001a6ff2fc2fd16ae744a5e9b73ae3b7053028483960ccb22a5"
+  },
+  {
+   "path": "10_Source_Archives/kaykit/kaykit_commits.txt",
+   "bytes": 498,
+   "sha256": "0f9f945f182df6cfa31be1b15215cb1f841a67149ce763e09380da8e46e7449f"
+  },
+  {
+   "path": "10_Source_Archives/kenney/animated-characters-1/Preview_305.png",
+   "bytes": 44036,
+   "sha256": "942380297f2a6e894959d014b9f9e013cf03152e7a086de189132f66550cc97a"
+  },
+  {
+   "path": "10_Source_Archives/kenney/animated-characters-1/Sample_70.png",
+   "bytes": 53712,
+   "sha256": "6bae582d3d788129794c8396f5fc1baca1ca74da3ed3754884395a58d9930a3f"
+  },
+  {
+   "path": "10_Source_Archives/kenney/animated-characters-1/kenney_animated-characters-1.zip",
+   "bytes": 718021,
+   "sha256": "9cc53e82c941781f26aa8fb39d40887cf14b1d74cca2d10ccc6e7c140a68f820"
+  },
+  {
+   "path": "10_Source_Archives/kenney/animated-characters-2/Preview_306.png",
+   "bytes": 41525,
+   "sha256": "6774e9febccffe71033a75cc07dd032513267e8aaf07c9aa3b186b2c33633f09"
+  },
+  {
+   "path": "10_Source_Archives/kenney/animated-characters-2/kenney_animated-characters-2.zip",
+   "bytes": 581436,
+   "sha256": "e92059003852b8e3f78cf50c2846480f8a93016f25f48a34c283d29d80d3e7e7"
+  },
+  {
+   "path": "10_Source_Archives/kenney/animated-characters-3/kenney_animated-characters-3.zip",
+   "bytes": 706470,
+   "sha256": "6c197462dc9976b522a07d11e0fb42b9caa7cf71d39abbc3ca708b69f13a40dd"
+  },
+  {
+   "path": "10_Source_Archives/kenney/animated-characters-3/preview_1120.png",
+   "bytes": 213490,
+   "sha256": "78466c744249ce3a589f6dd7d649de4f0797fd4b77364ade3088df6e2f67d40f"
+  },
+  {
+   "path": "10_Source_Archives/kenney/blocky-characters/kenney_blocky-characters_2.0.zip",
+   "bytes": 2148510,
+   "sha256": "5e123859aa0c1598342b600c6db197024a1d63eb9ec531398b310725f589887e"
+  },
+  {
+   "path": "10_Source_Archives/kenney/blocky-characters/preview_1335.png",
+   "bytes": 106669,
+   "sha256": "8cd352a9f9bcfb5dc51c23df5fb02965facd2d899bed3e172072ab32968e42b2"
+  },
+  {
+   "path": "10_Source_Archives/kenney/building-kit/kenney_building-kit.zip",
+   "bytes": 1611408,
+   "sha256": "b46e4fc873d02dad2ab2153846ede6cc242208e751b778d37f4e75bce23cb2be"
+  },
+  {
+   "path": "10_Source_Archives/kenney/building-kit/preview_1248.png",
+   "bytes": 121617,
+   "sha256": "93985e5364bc9c448b855b5bb220b3e0b8350a1ff5381519a372274e7cc436a9"
+  },
+  {
+   "path": "10_Source_Archives/kenney/building-kit/preview_variation_a_2.png",
+   "bytes": 119598,
+   "sha256": "24f5e24557508ea654ae181e5a6e0ef2d3b82314862a43cd054ddc8605244c3e"
+  },
+  {
+   "path": "10_Source_Archives/kenney/building-kit/sample_127.png",
+   "bytes": 99139,
+   "sha256": "d0bf69b090d180d4d772ac6ec92bf62306d8f32a72288a1793bcde1f769a8ee1"
+  },
+  {
+   "path": "10_Source_Archives/kenney/car-kit/kenney_car-kit_3.1.zip",
+   "bytes": 4814237,
+   "sha256": "fac7dacac5c7874348cf19729af3ef205f3d366493edaf0a827d93f4fdf3d0c4"
+  },
+  {
+   "path": "10_Source_Archives/kenney/car-kit/preview_1375.png",
+   "bytes": 161651,
+   "sha256": "a6241f3f50ce9f93cfe833091748877b94df552532255efb5f061c4aeee6dfc8"
+  },
+  {
+   "path": "10_Source_Archives/kenney/city-kit-commercial/kenney_city-kit-commercial_2.1.zip",
+   "bytes": 4096974,
+   "sha256": "f8b09b081c2bb88bcc126e2dec1cb40fd0dad7e7e591b6c26aaefe96fb35276b"
+  },
+  {
+   "path": "10_Source_Archives/kenney/city-kit-commercial/preview_1327.png",
+   "bytes": 146319,
+   "sha256": "1ec8dafdda03bb459ce23527133b12b10bbb150fab3133672015132f3b5e088f"
+  },
+  {
+   "path": "10_Source_Archives/kenney/city-kit-commercial/preview_variation_a_6.png",
+   "bytes": 531147,
+   "sha256": "0800b919a7ebc21a2c75c18d4174e1d943c2db7f2369f8723b68ab0d43132a89"
+  },
+  {
+   "path": "10_Source_Archives/kenney/city-kit-commercial/preview_variation_b_2.png",
+   "bytes": 524274,
+   "sha256": "fa18134c8cdc4c630038860ad0da7dc248add9e679131787e16eba1935a867af"
+  },
+  {
+   "path": "10_Source_Archives/kenney/city-kit-commercial/sample_151.png",
+   "bytes": 190802,
+   "sha256": "85b192aa4ab3177d2eadb34716a1049fe72bf92e5cc34c10c45892f81123b010"
+  },
+  {
+   "path": "10_Source_Archives/kenney/city-kit-industrial/kenney_city-kit-industrial_2.0.zip",
+   "bytes": 5045077,
+   "sha256": "5b381164e5760f3830a2dbee43b972deee38b2a695d091b56e238ab2910c96d2"
+  },
+  {
+   "path": "10_Source_Archives/kenney/city-kit-industrial/preview_1401.png",
+   "bytes": 185477,
+   "sha256": "c17173edec654e817f5b7449a98dcc23be24aa128e3f0a954c72fc6679f14c7b"
+  },
+  {
+   "path": "10_Source_Archives/kenney/city-kit-industrial/sample_173.png",
+   "bytes": 233707,
+   "sha256": "da7d3eaffba43b0068dca6e462a5d27aeabe320859a5c74b2241a22a5b4d3c6b"
+  },
+  {
+   "path": "10_Source_Archives/kenney/city-kit-roads/kenney_city-kit-roads_2.2.zip",
+   "bytes": 2852289,
+   "sha256": "374a4552115cbd11b4ec5c930ee31a533562dc78a09af249a655d03f7ea3b959"
+  },
+  {
+   "path": "10_Source_Archives/kenney/city-kit-roads/preview_1399.png",
+   "bytes": 170842,
+   "sha256": "bdee493d57e2cfe20f58218ed3a2f5dcf1aa4df883a7a9e36476e56337247c41"
+  },
+  {
+   "path": "10_Source_Archives/kenney/city-kit-roads/preview_variation_a_10.png",
+   "bytes": 577340,
+   "sha256": "7b37cf7df3844d016ae63e6c3ef9a4c1c7bf83698782c5035f5f2a548f9d3724"
+  },
+  {
+   "path": "10_Source_Archives/kenney/city-kit-roads/sample_171.png",
+   "bytes": 194687,
+   "sha256": "fd2a6725305726b706912636af5b388a5de7e15bdfe33ac74f3bf36d58115e3b"
+  },
+  {
+   "path": "10_Source_Archives/kenney/city-kit-suburban/kenney_city-kit-suburban_2.0.zip",
+   "bytes": 3038740,
+   "sha256": "5869c35cf30b1c87bdb2d197b6d325eebadd2ef08ea27f04797e8e08d77a9a39"
+  },
+  {
+   "path": "10_Source_Archives/kenney/city-kit-suburban/preview_1324.png",
+   "bytes": 138000,
+   "sha256": "3684e9eb1850ab9eb5b329ac5bd8d89c92b1cc54aa62d7afe24cfb5fabacb6c1"
+  },
+  {
+   "path": "10_Source_Archives/kenney/city-kit-suburban/preview_variation_a_5.png",
+   "bytes": 133454,
+   "sha256": "8aa131e1477e278fc41650b59bd7bfa6f340d4c6bc6a0cd84e74a1b0a003e355"
+  },
+  {
+   "path": "10_Source_Archives/kenney/city-kit-suburban/preview_variation_b_1.png",
+   "bytes": 131333,
+   "sha256": "e5d210ba7aa614e26117d3871225ed8765d79a91eff6aff5a78e5535444e17cf"
+  },
+  {
+   "path": "10_Source_Archives/kenney/city-kit-suburban/preview_variation_c.png",
+   "bytes": 134612,
+   "sha256": "0ca71ba55357f1af55d73d62368177325fe864a21ca214e9c6dcb90e8b45332e"
+  },
+  {
+   "path": "10_Source_Archives/kenney/city-kit-suburban/sample_149.png",
+   "bytes": 217792,
+   "sha256": "5aa4aa641d466b1ab07348a2924b170f24e398e5933c3e980e9d73fab4476b48"
+  },
+  {
+   "path": "10_Source_Archives/kenney/cube-pets/kenney_cube-pets_1.0_0.zip",
+   "bytes": 1132987,
+   "sha256": "d2f4d0b34b57f5a28fc639f809d0591a041e79ca294599459e673c93f0e924f5"
+  },
+  {
+   "path": "10_Source_Archives/kenney/cube-pets/preview_1365.png",
+   "bytes": 117654,
+   "sha256": "e75ace33453dd41f76fc50267b400bb048299f05dea0628eb72d1238b357fff4"
+  },
+  {
+   "path": "10_Source_Archives/kenney/factory-kit/kenney_factory-kit_3.0.zip",
+   "bytes": 4511890,
+   "sha256": "7e31fb2308e90304672bd15cd18fa9d9f02c03731a8cbc57a8e3e1c181dfb0a7"
+  },
+  {
+   "path": "10_Source_Archives/kenney/factory-kit/preview_1382.png",
+   "bytes": 184881,
+   "sha256": "7155107c8e9e96596e40d37e74492aad4b456371de584d4899c37a7a8d09a730"
+  },
+  {
+   "path": "10_Source_Archives/kenney/factory-kit/sample_164.png",
+   "bytes": 150338,
+   "sha256": "81e6ddc15ee60af66235447d4584b6bbbe1c004431d3baf4083916a213442025"
+  },
+  {
+   "path": "10_Source_Archives/kenney/food-kit/kenney_food-kit.zip",
+   "bytes": 4606270,
+   "sha256": "cdad90853682499b94c9fda2f87678b24bfd8f3264e0ed323f6b6a27fd7c6f6f"
+  },
+  {
+   "path": "10_Source_Archives/kenney/food-kit/preview_1249.png",
+   "bytes": 139035,
+   "sha256": "5824d6462448e59a111e8528cda7416484f1086b415aaa8b5fde02d65dbefe93"
+  },
+  {
+   "path": "10_Source_Archives/kenney/furniture-kit/Preview_207.png",
+   "bytes": 143404,
+   "sha256": "af104cc9b0d68c477b4375799c9a6cfc85d36b63c2397168d3e8a56176106d6e"
+  },
+  {
+   "path": "10_Source_Archives/kenney/furniture-kit/Sample_56.png",
+   "bytes": 147200,
+   "sha256": "14fa38f824d5deedd5a004cd9474b990dd43eeadf26d25f60d530d27f22bf1f7"
+  },
+  {
+   "path": "10_Source_Archives/kenney/furniture-kit/kenney_furniturePack.zip",
+   "bytes": 5580414,
+   "sha256": "68afa4e6dc8a53942379fb47f1e84ec735d46b77bb1c1ceb968e245693dde067"
+  },
+  {
+   "path": "10_Source_Archives/kenney/graveyard-kit/kenney_graveyard-kit_5.0.zip",
+   "bytes": 3623408,
+   "sha256": "1a93613f2e5675f3310acf49ec9ef13ae7adeb756ac3b205bfb6cc9311a81062"
+  },
+  {
+   "path": "10_Source_Archives/kenney/graveyard-kit/preview_1352.png",
+   "bytes": 142396,
+   "sha256": "8f348e0ce61651c00672901f2dcd8deec3f6d46b50236dd05dd0c0cbcb874ab9"
+  },
+  {
+   "path": "10_Source_Archives/kenney/graveyard-kit/sample_157.png",
+   "bytes": 135541,
+   "sha256": "152abc150ca638598289d1986ae4c2fe39fb59ecd8a7bce4aa0011529f1f1ba9"
+  },
+  {
+   "path": "10_Source_Archives/kenney/mini-characters/kenney_mini-characters_2.0.zip",
+   "bytes": 4024187,
+   "sha256": "add348e98ab9e23d9973c4740ef2c5cceb229c742106aca2d56b30a8f1241bb7"
+  },
+  {
+   "path": "10_Source_Archives/kenney/mini-characters/preview_1408.png",
+   "bytes": 151483,
+   "sha256": "0161f18251c10197b74faff72d2c7405bc104a0d1ead681f31638e6c9580075c"
+  },
+  {
+   "path": "10_Source_Archives/kenney/mini-dungeon/kenney_mini-dungeon_2.0.zip",
+   "bytes": 1796820,
+   "sha256": "19c4648680cb1d2e8836cade96cbf9781c0c1f45fbc6d2ce41cee8239a3ec4d8"
+  },
+  {
+   "path": "10_Source_Archives/kenney/mini-dungeon/preview_1396.png",
+   "bytes": 165816,
+   "sha256": "7b288141affc3a6a395caa04f0e81a9b22bff1cd6a6151fc51f3f958a3883d0c"
+  },
+  {
+   "path": "10_Source_Archives/kenney/mini-dungeon/sample_170.png",
+   "bytes": 156449,
+   "sha256": "7a65382e432f273014d2c96b4eb59bf1d99e49b3009888a7c9dbc702c7942c56"
+  },
+  {
+   "path": "10_Source_Archives/kenney/mini-forest/kenney_mini-forest_1.0.zip",
+   "bytes": 1118081,
+   "sha256": "8691614018075a66458e35915b8c358c2e6178648aedadafcdf313b924aa6581"
+  },
+  {
+   "path": "10_Source_Archives/kenney/mini-forest/preview_1394.png",
+   "bytes": 131266,
+   "sha256": "af386d5a6d958750395ac6d945fba9aaaf9cc30cdb7fa085252e65bca043b71d"
+  },
+  {
+   "path": "10_Source_Archives/kenney/mini-forest/sample_169.png",
+   "bytes": 135010,
+   "sha256": "eecf4eb023bfaabb1c8930e413a3a58991bab0b376c6818742a09f99b3e4046c"
+  },
+  {
+   "path": "10_Source_Archives/kenney/mini-shop/kenney_mini-shop_2.1.zip",
+   "bytes": 3677965,
+   "sha256": "51f1fafb0f5efdc7aec3af57138665a12aee5610d47bf4108cd8d4bd044a57a2"
+  },
+  {
+   "path": "10_Source_Archives/kenney/mini-shop/preview_1407.png",
+   "bytes": 149820,
+   "sha256": "7cdaadb08bf788e709aca54ef81e950fc0cc4f6e80331d26b38d2fec682ad640"
+  },
+  {
+   "path": "10_Source_Archives/kenney/mini-shop/sample_178.png",
+   "bytes": 159102,
+   "sha256": "bfe22b2ee48c40023d01f398293e1c324447fd14628a0ebbbfa29dda528ab0d2"
+  },
+  {
+   "path": "10_Source_Archives/kenney/modular-buildings/kenney_modular-buildings.zip",
+   "bytes": 1825490,
+   "sha256": "47e1614686b4c0fe55190e88b22ff2b8b10935edf61f37f478a9b6a99477edc6"
+  },
+  {
+   "path": "10_Source_Archives/kenney/modular-buildings/preview_1238.png",
+   "bytes": 107424,
+   "sha256": "492a478989b429315a00ba115fc3453c985337e50dfbd9d63592ce654e821a74"
+  },
+  {
+   "path": "10_Source_Archives/kenney/modular-buildings/preview_variation_a_0.png",
+   "bytes": 109972,
+   "sha256": "631460bf90b3f1260e826594c9d4ac31f280e201ddb016bd56c568562fffb33f"
+  },
+  {
+   "path": "10_Source_Archives/kenney/modular-buildings/preview_variation_b.png",
+   "bytes": 112200,
+   "sha256": "769d5ef0e9d41d2fdec69838b01da60836f7d144fa65b9733872fc023211658c"
+  },
+  {
+   "path": "10_Source_Archives/kenney/modular-buildings/sample_122.png",
+   "bytes": 104403,
+   "sha256": "fe0ed72be625c686d5c3a7c030d62ca862161945416452b7411705b830f9abf5"
+  },
+  {
+   "path": "10_Source_Archives/kenney/modular-cave-kit/kenney_modular-cave-kit_1.0.zip",
+   "bytes": 7025078,
+   "sha256": "48f37a6d4f241124cd7da17da1c6d4ed1bf1820bb149dcb233fbd5ebdd8ba996"
+  },
+  {
+   "path": "10_Source_Archives/kenney/modular-cave-kit/preview_1393.png",
+   "bytes": 214498,
+   "sha256": "b49217fdc4bf5e448735eaf43b668045e749c6a16c636f638f54da2a0303c2ef"
+  },
+  {
+   "path": "10_Source_Archives/kenney/modular-cave-kit/preview_variation_a_9.png",
+   "bytes": 628037,
+   "sha256": "6cc823e2d96fabc4b0ccb7857a195ccfcb48801438f237e60f3f98998ad3407d"
+  },
+  {
+   "path": "10_Source_Archives/kenney/modular-cave-kit/preview_variation_b_3.png",
+   "bytes": 650849,
+   "sha256": "b3d622b0771179e9c03cc6bf9e89accfe911579bf797ec7e3ba9ad818910b9d5"
+  },
+  {
+   "path": "10_Source_Archives/kenney/modular-cave-kit/sample_168.png",
+   "bytes": 255437,
+   "sha256": "01350e2604223b174852717bf0b9762dfdb435e23a908141fe5070ab629d91bd"
+  },
+  {
+   "path": "10_Source_Archives/kenney/modular-dungeon-kit/kenney_modular-dungeon-kit_2.0.zip",
+   "bytes": 6066074,
+   "sha256": "bd7834276915424b92603fe98bf8254b591405d4c17d01cbba4fa7263144486b"
+  },
+  {
+   "path": "10_Source_Archives/kenney/modular-dungeon-kit/preview_1362.png",
+   "bytes": 193194,
+   "sha256": "edc70497bc832c40d7f0eadaceab52354a854fcba5ac7f723a7fc7e31636414e"
+  },
+  {
+   "path": "10_Source_Archives/kenney/modular-dungeon-kit/sample_158.png",
+   "bytes": 217916,
+   "sha256": "845be5bd159885255f8cba1d2ec0e69dd240e9e1d33bb09984b60820027346f3"
+  },
+  {
+   "path": "10_Source_Archives/kenney/nature-kit/Nature Kit (2.1).zip",
+   "bytes": 10537521,
+   "sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d"
+  },
+  {
+   "path": "10_Source_Archives/kenney/nature-kit/Preview_320.png",
+   "bytes": 161984,
+   "sha256": "656802eb58e9f620ee4d829b8265931462601d812a7134e9c4a509598800372d"
+  },
+  {
+   "path": "10_Source_Archives/kenney/nature-kit/Sample_75.png",
+   "bytes": 132334,
+   "sha256": "7ba27f1a14af2c60bc06a5a839e9956ae8d793e4a25c466c9c8fe6832d09e2a7"
+  },
+  {
+   "path": "10_Source_Archives/kenney/retro-textures-liminal/kenney_retro-textures-liminal_1.0.zip",
+   "bytes": 987629,
+   "sha256": "532db2fdf1f0541e7b95cb9a0a11f528042d0468a622496bf3bbb1d62c7fd758"
+  },
+  {
+   "path": "10_Source_Archives/kenney/retro-textures-liminal/preview_1410.png",
+   "bytes": 120522,
+   "sha256": "0cea053dd833ccf669d692aaff2c8c4ef08156526187982fe605e2afe75c3842"
+  },
+  {
+   "path": "10_Source_Archives/kenney/retro-textures-liminal/sample_180.png",
+   "bytes": 262206,
+   "sha256": "ebc775dc449bce209cd68d9f61d25229b8021552841d15307fb0fd9ca5337f9b"
+  },
+  {
+   "path": "10_Source_Archives/kenney/retro-urban-kit/kenney_retro-urban-kit.zip",
+   "bytes": 2161463,
+   "sha256": "19201cbcb0d90080dfc33b54f5b4be2089de927c2a23274180798e7166d6b6ca"
+  },
+  {
+   "path": "10_Source_Archives/kenney/retro-urban-kit/preview_1302.png",
+   "bytes": 197909,
+   "sha256": "4e721fe2c123dd14bef0153517da5e1be05bc96505f803be2d19d7482d7927e9"
+  },
+  {
+   "path": "10_Source_Archives/kenney/retro-urban-kit/sample_145.png",
+   "bytes": 159976,
+   "sha256": "070a5b455f2d49a58650a22ab1ec4a3d7e59a8861618b04aac8359aea90ad9c2"
+  },
+  {
+   "path": "10_Source_Archives/kenney/skyboxes-1/kenney_skyboxes.zip",
+   "bytes": 4972122,
+   "sha256": "ff339713105fe1b777ecafa0b66094e8fb1431cfcf88df761b9ad015aadf4028"
+  },
+  {
+   "path": "10_Source_Archives/kenney/skyboxes-1/preview_1395.png",
+   "bytes": 53337,
+   "sha256": "e314849c7109723b070c306aaa4f3c935beb476cd5a1d4e2f1860c870fde9cca"
+  },
+  {
+   "path": "10_Source_Archives/kenney/skyboxes-1/sample_day.png",
+   "bytes": 127193,
+   "sha256": "794c2faf59792ee5891779d59eebe0761d213aa979ca7cf17520dd8c2387207d"
+  },
+  {
+   "path": "10_Source_Archives/kenney/skyboxes-1/sample_night.png",
+   "bytes": 149365,
+   "sha256": "0cc39693e367dc419563cc82667488666ed9fe04bdcb7f56cae8d121ffdff199"
+  },
+  {
+   "path": "10_Source_Archives/kenney/survival-kit/kenney_survival-kit.zip",
+   "bytes": 1948174,
+   "sha256": "c3586341b5932c87eb43d75d915434f47daed168b17ed36a03e8ca9977c7443e"
+  },
+  {
+   "path": "10_Source_Archives/kenney/survival-kit/preview_1236.png",
+   "bytes": 116128,
+   "sha256": "31c7a8031e7d800d8b8e0d33734e7e10c8aa02917144d399a2e8095895aa4b96"
+  },
+  {
+   "path": "10_Source_Archives/kenney/survival-kit/sample_120.png",
+   "bytes": 94271,
+   "sha256": "701745dfb5e19516ffd4431f1802cd2a85f2da3dd2aafcd06e66aba1a13c5429"
+  },
+  {
+   "path": "10_Source_Archives/kenney/train-kit/kenney_train-kit_0.zip",
+   "bytes": 5266588,
+   "sha256": "cf50d77e8cbacbf38dd50826d4bce5392db8e4f67373d3c4e583b0ed0e474475"
+  },
+  {
+   "path": "10_Source_Archives/kenney/train-kit/preview_1266.png",
+   "bytes": 144729,
+   "sha256": "2943293853c6ba25d01eb1b99dbf5489542124d0b2e3513e6d4e85c2778b4d8a"
+  },
+  {
+   "path": "10_Source_Archives/kenney/watercraft-kit/kenney_watercraft_kit_0.zip",
+   "bytes": 1884801,
+   "sha256": "149e303de27b7eeb7b6b6ae3471649175b6ff6ad8b8e4afc8fc4b47a6e2940bb"
+  },
+  {
+   "path": "10_Source_Archives/kenney/watercraft-kit/preview_1239.png",
+   "bytes": 131831,
+   "sha256": "da2a224fff43d479938c99e01c4ae6845635f7a247dc1461248e536946387bd1"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/5-low-poly-animals/Animals Pack by Quaternius.zip",
+   "bytes": 787893,
+   "sha256": "b3268015beed5d1e1d745e004a37ca2ec215e6ac1bf37541f91c1908c58a2e39"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/5-low-poly-animals/FINALRENDER.gif",
+   "bytes": 3086782,
+   "sha256": "c2c2ba78cf0e0e4ddb9caabf2f049d8cb80eda8d9267a9c076eb4e7414b25fb0"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/animated-animales-low-poly/Animal Pack Vol.2 by @Quaternius.zip",
+   "bytes": 2069972,
+   "sha256": "6d8f6789d65dbdb352ebad98a4209f26b41b384e87d81bc05e9ca76139db1248"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/animated-animales-low-poly/Preview_201.png",
+   "bytes": 359631,
+   "sha256": "42a7d84ba3fd78df26143d003e2401e47e122d2286c9de43b8c38809462d5f9b"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/animated-characters-pack/preview_1012.png",
+   "bytes": 1781372,
+   "sha256": "0a4e9f0f00f4751d25eccb516029ee807d7a8057fd789851bbcafa1ec4f538e1"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/animated-characters-pack/ultimate_animated_character_pack_by_quaternius.zip",
+   "bytes": 48430012,
+   "sha256": "0295062cbc72da52ee804f39ac38694901a40458011f9b2638fc7ef13ed509da"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/animated-fish/Animated Fish Pack by @Quaternius.zip",
+   "bytes": 1024233,
+   "sha256": "c56a4bf3468e900ed9d881037334152dc203f93b656373347c8a7fc3dedb1855"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/animated-fish/Fish PACK.png",
+   "bytes": 1871893,
+   "sha256": "1b26862c38da6abd3597150e4c15768910436e6a4585c1c55d8aa8fb2920f9da"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/animated-human-low-poly/Animated Human by @Quaternius_0.zip",
+   "bytes": 5010069,
+   "sha256": "dcd72162b5e59495efc629fb624d9e1deb12124b68291ad4fa3ce66b4fc24db3"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/animated-human-low-poly/WalkingAnimations_0.gif",
+   "bytes": 4305715,
+   "sha256": "44d2d9c33ceaf6bb181752ebc5167393b00fc5531280cf890344dc38dc5d7511"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/fantasy-props-megakit/fantasy_props_megakitstandard.zip",
+   "bytes": 73727082,
+   "sha256": "0bc1e5843c9f245c44bda82f97f738b09f88fe51bb34d2a69a7847a969f868e3"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/fantasy-props-megakit/preview_fantasyprops.jpg",
+   "bytes": 294489,
+   "sha256": "c29444436fadc36cced069db1f84cb1512a7f50252b85d36e3dcf7a2b3353bf6"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/furniture-low-poly/Furniture Pack by @Quaternius.zip",
+   "bytes": 2852748,
+   "sha256": "bc7b3f75828844f2606291daa6a9689ae4504e6c9e0b142488b2ec4b59a85b1b"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/furniture-low-poly/Furniturepack2.jpg",
+   "bytes": 90609,
+   "sha256": "e6920194c1bf058f1ed59e42107f7ed08beefe80d8f296f7d1dceece15961d62"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/itch-downtown-city-megakit/Downtown City MegaKit[Standard].zip",
+   "bytes": 234753092,
+   "sha256": "5b1a945576d54cdbb4ccc9c3d52711e6d530da74c74c586407ecc28b165335da"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/itch-lowpoly-farm-buildings/Farm Buildings by Quaternius.zip",
+   "bytes": 3569351,
+   "sha256": "12b3a6ad979895585f6b576e5aa90310afdc4247c3ccf8d1836bcb3a59865e97"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/itch-universal-base-characters/Universal Base Characters[Standard].zip",
+   "bytes": 128968391,
+   "sha256": "fdbf1804c90dfc1ea03e992bff7da2dfd1a79318e13270a660180f9308455f40"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/low-poly-cars-0/CarPack.zip",
+   "bytes": 585105,
+   "sha256": "ca3eebf2213caec864ec9dce5155e5f1591b58e7e1ab38d99ac8de7c43062ec8"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/low-poly-cars-0/JvgEzQ9.png",
+   "bytes": 630086,
+   "sha256": "1f65a3d45b3f64cac3aeeaee84f18926545d00e1f789a32c93da67d99844397f"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/low-poly-food-pack/preview_1011.png",
+   "bytes": 1592536,
+   "sha256": "89779269fa2c2ca29042d350272d42e5cc719f2817a60f8698d28822775fb61d"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/low-poly-food-pack/ultimate_food_pack_by_quaternius.zip",
+   "bytes": 12199424,
+   "sha256": "133e8d0610936846ee667447cdca72c9d5ace3e35084bf905a1e1653100c755b"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/low-poly-furniture-1/Furniture pack Vol.2 by Quaternius.zip",
+   "bytes": 686059,
+   "sha256": "03c03163541b86691f5c35a2a87a161ea9e6d603e98e393104ca02d2176f47e6"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/low-poly-furniture-1/Furniture render.png",
+   "bytes": 1708824,
+   "sha256": "68d391057fe49ec70d67e88d9d3dfc271ccc391141dfe3c9b4d000c3835ff6f2"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/low-poly-nature-pack-1/preview_271.jpg",
+   "bytes": 470595,
+   "sha256": "448e6b0fd86235dd918bf735af969a579ae31be0248bf37e924a596fa577d47d"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/low-poly-nature-pack-1/ultimate_nature_pack_by_quaternius_1.zip",
+   "bytes": 22990249,
+   "sha256": "92daf8b532f60ac0fb53371144d0f8e9ec2f82a2fa408effdf1a64cb8fbaee09"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-animated-farm-animal-pack/Farm Animals by @Quaternius.zip",
+   "bytes": 6965696,
+   "sha256": "9ff42b7e2445eaf259e4734c08172637db92e4b59a6145909ac56d946152c39b"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-animated-farm-animal-pack/Farmpack.gif",
+   "bytes": 4794183,
+   "sha256": "39b42e247f5fd85341b3cff9b531bba91a834efbebea5a827bdc3a2f7dea328e"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-animated-monsters/Animated Monster Pack by @Quaternius.zip",
+   "bytes": 1408836,
+   "sha256": "acab2bddc5939f9b1b92c930507d73e0fd80037a39631cf2049bb6cfcaec1acd"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-animated-monsters/Monsterpackgif.gif",
+   "bytes": 6095761,
+   "sha256": "b0ba4cd6c916f3a8a9e9d8cf8b0eaa26aa30543d63d72588f12e7e8a3609b903"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-buildings-pack/preview_1013.png",
+   "bytes": 597456,
+   "sha256": "4c724dc71713f37413a71c4d6fc3e563aa9107b732aa22aed5cb3f59fbf6b951"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-buildings-pack/ultimate_textured_building_pack_by_quaternius.zip",
+   "bytes": 29961262,
+   "sha256": "ff876502f53f6d4c35104378e8322ec8253fd0ee45c8ec28d9dc81df54b80e85"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-buildings/Buildings pack by @Quaternius_0.zip",
+   "bytes": 2506604,
+   "sha256": "aa1add05a7f4254efba848849aa705670b3d05e99906bd4e6f8252038d69b7d2"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-buildings/buildingspack2_0.jpg",
+   "bytes": 319156,
+   "sha256": "37ce10c9b3ab8879edcbf144babcaea2811622558e40e6b58a40f42039f53c40"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-cars/Car Pack.zip",
+   "bytes": 911283,
+   "sha256": "40b1f046227d1d7d3bc208e6dffb36803af71fa62476e371019d76860f08ce07"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-cars/carsvol2.jpg",
+   "bytes": 86863,
+   "sha256": "f4535a1ea50b27a1cf89d13804aa312cede80a403d427785746a100cad7ffd4a"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-crops-pack/nature_crops_pack_by_quaternius.zip",
+   "bytes": 13368975,
+   "sha256": "48de7f1e092750a3832501e79d1463abeec8218c76090fc4b81fa8dfccacdb52"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-crops-pack/preview_1014.png",
+   "bytes": 1687087,
+   "sha256": "9b39bb5326a5125457d7bd2826d9fce15761a8f67706f3f7b39cd4e24f9c2605"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-house-interior-pack/preview_275.jpg",
+   "bytes": 496245,
+   "sha256": "5327505a592381bdd50eb79eebebeb36c8186c079ea37a7ed910796f06cef42a"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-house-interior-pack/ultimate_house_interior_pack_-_june_2020.zip",
+   "bytes": 12780107,
+   "sha256": "e59e14f0c2f57c6e5d3a057a77deeb7416c4fe3a6bdc5f27c8431f8a0bd7bbbb"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-modular-dungeon-pack/DungeonPack.png",
+   "bytes": 2513074,
+   "sha256": "96211949a36399c9259bd222dc3117517c859a91a667dfe2a8fcc5b954479933"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-modular-dungeon-pack/Updated Modular Dungeon - May 2019.zip",
+   "bytes": 9286217,
+   "sha256": "bb9959ffd2c80b28bcd4ea574eaf4c9dd62a70fda4d61dbc5d6f5193a3f94630"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-modular-street-pack/Preview_217.png",
+   "bytes": 880824,
+   "sha256": "76a9fa4aac560f95a63dc15779bda2f205a3c211a10d3c958fe16432438078b1"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-modular-street-pack/Street Pack by @Quaternius.zip",
+   "bytes": 3758046,
+   "sha256": "7eb99b2e16a083e117ad4bc78cbab6c93014d74b3babe3da2239606dab3ea883"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-posed-humans/Posed Background Characters by @Quaternius.zip",
+   "bytes": 5454940,
+   "sha256": "31bb7e3ce0a43e6b48e81390ffc37ba0fa64f192b8e4133164df0862c9fe7193"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-posed-humans/backgroundcharacters.jpg",
+   "bytes": 199683,
+   "sha256": "8ca6b7b7538b0c38885d8898ef68206bd93f371ab1d57b83ae0a1480fa7dc426"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-public-transport/Public Transport_0.zip",
+   "bytes": 1411819,
+   "sha256": "09155a7491c54e1a3db13bcc4b65d4cfb97839472858604c4a4910c65b294339"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-public-transport/publictransport_0.jpg",
+   "bytes": 344795,
+   "sha256": "75950108151cf880d6d06a51b66d7dcf9ae4707ed00f849885794886b99e6c7c"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-rpg-characters/preview_278.jpg",
+   "bytes": 365803,
+   "sha256": "9341f9136b1e846a211333892b7814e3c5eee5428313e6d2089f8e222f02f7d0"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-rpg-characters/rpg_characters_-_nov_2020.zip",
+   "bytes": 12852133,
+   "sha256": "5399e0cfaf313ff362455de4086488d093465434b1b93b0ced649f3773a15fd7"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-ship-pack/Preview_218.png",
+   "bytes": 3131685,
+   "sha256": "2cba7700f1ef5d74f67ac5d37f029fb48d88a2b14f4b8a99e7f3b1865c6604c3"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-ship-pack/Ships by @Quaternius.zip",
+   "bytes": 3903830,
+   "sha256": "2ede2d53ac98bccef91671399298b0cd8404ef9bf2277dbbbb5de4636b6af15c"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-survival-pack/preview_277.jpg",
+   "bytes": 372961,
+   "sha256": "9b3536c0f2f4c3ff369523286108d3bd46aa33e5fe8a86f4ed75b766b9397200"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-survival-pack/survival_pack_-_sept_2020.zip",
+   "bytes": 6016340,
+   "sha256": "8c49adf65f6307f09b2bb41bb776224f597430a374486d99d810855e8e85dbfe"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-textured-trees/preview_274.jpg",
+   "bytes": 579762,
+   "sha256": "546bab5153b21748f90fc37e84fbd4a7f6df4f26ba09b9b37863b58ed304c1c1"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/lowpoly-textured-trees/textured_stylized_trees_-_may_2020.zip",
+   "bytes": 11977008,
+   "sha256": "795469732f7ce424c0f132ccb8e8f92a73b0b18d070c40f0928afe62c10bd132"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/medieval-village-megakit/medieval_village_megakitstandard.zip",
+   "bytes": 100025527,
+   "sha256": "58c3e1b9713ee85749ade230c36e1195af5d96951435532b4411e993b46387bd"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/medieval-village-megakit/preview_377.jpg",
+   "bytes": 258320,
+   "sha256": "fe3544923b45cfb3fb99c8ef3c285d922fda8f08dc64aeb1dd6f5c9ef3a4c180"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/modular-sci-fi-megakit/modular_scifi_megakitstandard.zip",
+   "bytes": 48563245,
+   "sha256": "4ca9acbc7a13e7baa48e24c4853b779889b7ab21587004c36668826e705c8a10"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/modular-sci-fi-megakit/preview_3_7.png",
+   "bytes": 2404035,
+   "sha256": "6dd9792cb85d33b0c2f74e8a04973e446e6111296eaaff9c455ae47f9ef139f4"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/sci-fi-essentials-kit/preview_1_5.jpg",
+   "bytes": 275133,
+   "sha256": "86521cb138610ad34d79c579392d7908dd960633e1136e0743e9a187ef2871b9"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/sci-fi-essentials-kit/sci-fi_essentials_kit_models.zip",
+   "bytes": 87836656,
+   "sha256": "f5cb9382a029730f9fa8f93e7fdb103c1aaaec094a22b1397833ce0e48bd1016"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/sci-fi-essentials-kit/sci-fi_essentials_kit_textures.zip",
+   "bytes": 79073911,
+   "sha256": "d80b61c7be7200c68e584f25292df6d0620516d5eb4d2043aec2cc54decb1e55"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/stylized-nature-megakit/stylized_nature_megakitstandard.zip",
+   "bytes": 104088529,
+   "sha256": "298f6732b872e4cf7b30e6e7abf9641c7f6dc6b326df37ac089533ed7e3d58c9"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/stylized-nature-megakit/stylizednaturemegakit.jpg",
+   "bytes": 560136,
+   "sha256": "138da48c5d0ac99ee1cd3821b524196ca0a25c05022f263b27f48a62e431f6a7"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/textured-cute-monster-pack/cute_animated_monsters_-_aug_2020.zip",
+   "bytes": 10181866,
+   "sha256": "844824c04936a9af954ee82011f98ad8c14ba291a20a0dd0b83c172764ba0eb2"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/textured-cute-monster-pack/preview_276.jpg",
+   "bytes": 505865,
+   "sha256": "4adfb18c9375f94be1dd8dd60cc57eafa25a293bb8febbbe158ee150178aa617"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/universal-animation-library-2/ual2.png",
+   "bytes": 2197550,
+   "sha256": "09f32b9149dbd4cf8a830ff41bc9b809db5a38b4e88fbb58ede56200b2d95a5e"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/universal-animation-library-2/universal_animation_library_2standard.zip",
+   "bytes": 10257419,
+   "sha256": "ec0e40d6d78fe9aaad59e322f40865a8675c22f0745e291622e54520391a9217"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/universal-animation-library/preview_1323.png",
+   "bytes": 2424027,
+   "sha256": "4491742a3ffe68c571a04fdf8fdf9bf761a3cba690b60d96e87c858df92159ab"
+  },
+  {
+   "path": "10_Source_Archives/quaternius/universal-animation-library/universal_animation_librarystandard.zip",
+   "bytes": 14541205,
+   "sha256": "18ff1a7215f4852b320203e8aaf02a1578b5c8eef9027fbaedfcedc7b85a3ac2"
+  }
+ ]
+}

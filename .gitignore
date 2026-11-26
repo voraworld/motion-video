@@ -5,3 +5,12 @@ hyperframes/renders/
 .hyperframes/
 .DS_Store
 .env
+
+# Arsip Ganjil 3D asset library: binary asset folders are delivered as ZIPs, not committed
+ARSIP-GANJIL-3D-ASSET-LIBRARY/0*/
+ARSIP-GANJIL-3D-ASSET-LIBRARY/10_Source_Archives/**
+!ARSIP-GANJIL-3D-ASSET-LIBRARY/10_Source_Archives/README.md
+!ARSIP-GANJIL-3D-ASSET-LIBRARY/10_Source_Archives/SOURCE_MANIFEST.json
+!ARSIP-GANJIL-3D-ASSET-LIBRARY/10_Source_Archives/kaykit/
+!ARSIP-GANJIL-3D-ASSET-LIBRARY/10_Source_Archives/kaykit/kaykit_commits.txt
+_delivery/
