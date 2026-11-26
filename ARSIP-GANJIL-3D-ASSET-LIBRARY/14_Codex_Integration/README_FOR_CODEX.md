@@ -13,7 +13,7 @@ Style target: dark stylized low-poly miniature. Horror comes from lighting/mater
 | 05_Vehicles, 06_Props/<Everyday, Investigation, Horror, Furniture, Equipment>, 07_Character_Accessories | Vehicles, props, hats/hair/weapons/gear |
 | 08_Animations/<Locomotion, Interaction, Reaction, Combat, Horror, _Universal_Libraries, _Rigs_and_Mannequins> | Clip-library files (GLB/FBX that mostly hold animations) |
 | 09_Materials_Textures | Poly Haven 1k PBR sets + 1k HDRIs, Kenney liminal textures, skyboxes |
-| 10_Source_Archives | Untouched original downloads (+ Blender-only files, Tier D) |
+| 10_Source_Archives | **Inventory only** (`SOURCE_INVENTORY.md/.json`): source of every asset (direct URL, SHA-256, license, formats inside) + packs found but not downloaded. Original archives are not in this repo. |
 | 11_Licenses | License files per pack code |
 | 12_Visual_Catalog | `index.html` (phone friendly), contact sheets, renders, official previews |
 | 13_Metadata | Raw inspection data, QC, three.js load test, SHA256 |
@@ -109,3 +109,10 @@ Most stylized packs use one small atlas/colormap per pack (cheap to recolor via 
 
 ## 10. Licenses & attribution
 All production assets: CC0 except a few CC BY 3.0/4.0 community items (attribution REQUIRED, ready-made credit lines in `AssetLicenses.md`). Filter `attribution_required==true`. License files: `11_Licenses/<PACK_CODE>/`.
+
+## 11. Need an asset that is missing?
+Open `10_Source_Archives/SOURCE_INVENTORY.md` (machine-readable: `SOURCE_INVENTORY.json`):
+- Section A: every source already used, with direct download URLs + SHA-256 (re-download to get the FBX/OBJ/Blend alternatives that were not copied into the library).
+- Section B: candidates not downloaded yet — official Quaternius/Kenney OpenGameArt packs, itch.io packs with free/paid status, community items with checked licenses, Poly Haven ids not used, KayKit repos not cloned, unscanned search leads.
+- "How to fetch" table: per-host access method (OpenGameArt direct links, itch.io free download endpoint, git clone, Poly Haven API) and known blocks (Google Drive quota, kenney.nl 403, Poly Pizza Cloudflare).
+After downloading: check license, prefer GLB/glTF, run a three.js load test, add an entry to AssetRegistry.json with the same fields.

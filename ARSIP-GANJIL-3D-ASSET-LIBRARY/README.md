@@ -12,3 +12,5 @@ Start here:
 3. `12_Visual_Catalog/index.html` — visual catalog (phone friendly).
 
 If you received split ZIPs (AG-*.zip), unzip them all into the same parent folder; each contains paths starting with `ARSIP-GANJIL-3D-ASSET-LIBRARY/`.
+
+Full library (all asset folders) lives in https://github.com/assujiar/AG-Assets (branch `claude/arsip-ganjil-asset-library-mob182`). This repo only carries the docs/registry/catalog.

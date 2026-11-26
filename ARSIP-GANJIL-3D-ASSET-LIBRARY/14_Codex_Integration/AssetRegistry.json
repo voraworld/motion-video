@@ -441952,9 +441952,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0002",
@@ -441991,9 +441993,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0003",
@@ -442030,9 +442034,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0004",
@@ -442069,9 +442075,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0005",
@@ -442108,9 +442116,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0006",
@@ -442147,9 +442157,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0007",
@@ -442186,9 +442198,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0008",
@@ -442225,9 +442239,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0009",
@@ -442265,9 +442281,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0010",
@@ -442305,9 +442323,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0011",
@@ -442344,9 +442364,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0012",
@@ -442383,9 +442405,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0013",
@@ -442422,9 +442446,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0014",
@@ -442461,9 +442487,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0015",
@@ -442500,9 +442528,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0016",
@@ -442539,9 +442569,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0017",
@@ -442579,9 +442611,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0018",
@@ -442618,9 +442652,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0019",
@@ -442657,9 +442693,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0020",
@@ -442696,9 +442734,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0021",
@@ -442735,9 +442775,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0022",
@@ -442774,9 +442816,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0023",
@@ -442813,9 +442857,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0024",
@@ -442852,9 +442898,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0025",
@@ -442891,9 +442939,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0026",
@@ -442930,9 +442980,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   },
   {
    "asset_id": "AG-UNSUP-0027",
@@ -442969,9 +443021,11 @@
    "unique_model": false,
    "approval_status": "UNSUPPORTED",
    "compatibility_notes": [
-    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only."
+    "Only a .blend (or archive containing only .blend) is provided. Not loadable by Three.js without conversion in Blender, which this project excludes. Kept in source archives for reference only.",
+    "Original file not stored in this repo; download URL in 10_Source_Archives/SOURCE_INVENTORY.json (acquired[] with status UNSUPPORTED_BLEND_ONLY)."
    ],
-   "visual_style": "Community (Blender-only)"
+   "visual_style": "Community (Blender-only)",
+   "source_files_in_repo": false
   }
  ],
  "unavailable_sources": [
